@@ -109,12 +109,10 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href={DONATION_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/partnership"
                   className="hover:text-white transition-colors inline-flex items-center gap-1.5 font-bold text-[#F0BF5F]"
                 >
-                  ❤️ Donate on GoFundMe
+                  ❤️ Partner With Us
                 </a>
               </li>
             </ul>

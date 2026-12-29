@@ -10,7 +10,7 @@ import { TicketStub } from "@/components/TicketStub";
 import { TicketModal } from "@/components/TicketModal";
 import { Button } from "@/components/ui/Button";
 import { ARTISTS, FESTIVAL_INFO, TESTIMONIALS, Artist } from "@/data/lineup";
-import { TICKET_TIERS, TicketTier, EVENTBRITE_URL, DONATION_URL } from "@/data/tickets";
+import { TICKET_TIERS, TicketTier, EVENTBRITE_URL } from "@/data/tickets";
 import { Calendar, MapPin, Sparkles, Flame, Clock, Music, ArrowRight, Play, Check, Heart, HandHeart, Gift } from "lucide-react";
 
 export default function HomePage() {
@@ -57,7 +57,7 @@ export default function HomePage() {
   };
 
   const handleDonate = () => {
-    window.open(DONATION_URL, "_blank", "noopener,noreferrer");
+    window.location.href = "/partnership";
   };
 
   const featuredArtists = ARTISTS.filter((a) => a.featured);
@@ -465,7 +465,7 @@ export default function HomePage() {
                 onClick={handleDonate}
               >
                 <Heart className="w-6 h-6 mr-2 fill-ink" />
-                SUPPORT ON GOFUNDME NOW →
+                PARTNER WITH US NOW →
               </Button>
             </div>
 
@@ -486,7 +486,7 @@ export default function HomePage() {
               {/* Campaign Callout Card */}
               <div className="bg-tertiary-gold/30 border-2 border-ink p-6 neo-shadow space-y-4">
                 <div className="flex justify-between items-center font-mono text-sm font-bold">
-                  <span className="text-ink">GOFUNDME CAMPAIGN</span>
+                  <span className="text-ink">PARTNERSHIP DRIVE</span>
                   <span className="text-primary font-bold uppercase">ACTIVE SEED DRIVE</span>
                 </div>
                 <div className="w-full h-4 bg-paper border-2 border-ink overflow-hidden p-0.5">
@@ -508,12 +508,10 @@ export default function HomePage() {
                   MAKE A SEED DONATION
                 </Button>
                 <a
-                  href={DONATION_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/partnership"
                   className="inline-flex items-center font-mono text-sm font-bold text-ink underline hover:text-primary transition-colors py-3 px-2"
                 >
-                  READ FULL GOFUNDME STORY ↗
+                  EXPLORE PARTNERSHIP →
                 </a>
               </div>
             </div>
